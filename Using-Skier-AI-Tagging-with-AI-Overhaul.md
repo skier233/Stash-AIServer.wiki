@@ -6,4 +6,14 @@ Any time you want to perform an action with an installed plugin with AI Overhaul
 # Tagging Scenes
 There are a handful of different ways you can tag scenes with `Skier AI Tagging`:
 * From the Scenes Library/Search page, you can use:
-    * `Tag Selected Scenes`
+    * `Tag Selected Scenes` if you have scenes selected to tag those specific scenes
+    * `Tag Page Scenes` to tag all the scenes visible on the page
+    * `Tag All Scenes` to tag all of the scenes in stash
+* From the Scenes Detail page when you've clicked on a scene, you can use `Tag Scene` to tag that specific scene
+
+# Tagging Images
+All of the actions mentioned above have corresponding variants for images so you can tag them just like scenes ^
+GIF's are now supported as well
+
+# Tagging Scenes that were already processed by `AI Tagger`
+The old method of AI Tagging scenes was with the `AI Tagger` plugin. If you've already tagged lots of scenes with this plugin, don't worry! `Skier AI Tagging` is backwards compatible with the data stored from `AI Tagger`. Simply tag those scenes again as if they were an untagged scene and `Skier AI Tagging` will find the old data and move it to the new system and avoid running the AI models again unless they are needed.
