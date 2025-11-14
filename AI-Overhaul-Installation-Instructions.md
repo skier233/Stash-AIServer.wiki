@@ -28,7 +28,9 @@ AI Overhaul is now successfully installed. However, for it to actually do anythi
    * If your [nsfw_ai_model_server ](https://github.com/skier233/nsfw_ai_model_server?tab=readme-ov-file#nsfw-ai-tagging-enhance-your-local-content-organization) uses different file paths from stash, set the path mapping(s) by configuring the plugin once installed (just like you did above for AI Overhaul)
    * If your [nsfw_ai_model_server ](https://github.com/skier233/nsfw_ai_model_server?tab=readme-ov-file#nsfw-ai-tagging-enhance-your-local-content-organization) is running at a different url than the default, edit the url as well
    * For more info on [Skier AI Tagging](https://github.com/skier233/Stash-AIServer/wiki/Using-Skier-AI-Tagging-with-AI-Overhaul), check out [Using Skier AI Tagging](https://github.com/skier233/Stash-AIServer/wiki/Using-Skier-AI-Tagging-with-AI-Overhaul)
-1. Install Personalized TF-IDF Recommender
+1. Install Personalized TF-IDF Recommender**
    * This will show recommended scenes in the `Recommended Scenes` page based on data from `Skier AI Tagging` and what scenes you've watched previously.
-1. Install Tag Hybrid Recommender
-   * This will show recommended similar scenes in the `Similar` tab of the `Scene Details` page to let you see scenes similar to the current scene.
+1. Install Tag Hybrid Recommender**
+   * This will show recommended similar scenes in the `Similar` tab of the `Scene Details` page to let you see scenes similar to the current scene based on data from `Skier AI Tagging`.
+
+** = These recommenders are fairly simple POC's. They will likely be somewhat useful but expect far more advanced and capable recommenders in the future. These Recommenders will benefit greatly from processing scenes with `Skier AI Tagging`. See [Using Skier AI Tagging](https://github.com/skier233/Stash-AIServer/wiki/Using-Skier-AI-Tagging-with-AI-Overhaul) to get started tagging.
