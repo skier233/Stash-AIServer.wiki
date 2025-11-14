@@ -18,3 +18,16 @@
 ## Installing plugins for AI Overhaul
 AI Overhaul is now successfully installed. However, for it to actually do anything useful, you're probably going to want to install some plugins which is what lets AI Overhaul recommend content, perform actions like processing videos with AI, etc.
 
+### Installing AI Overhaul plugins is easy:
+1. Go to `Settings->Tools->AI Overhaul Settings`.
+1. Click Install at the bottom for which plugin you want to install.
+1. After installed, you can configure installed plugins with the configure button.
+
+## Recommended Setup
+1. Install `Skier AI Tagging` to be able to tag images and videos.
+   * If your nsfw_ai_model_server uses different file paths from stash, set the path mapping(s) by configuring the plugin once installed (just like you did above for AI Overhaul)
+   * If your nsfw_ai_model_server is running at a different url than the default, edit the url as well
+1. Install Personalized TF-IDF Recommender
+   * This will show recommended scenes in the `Recommended Scenes` page based on data from `Skier AI Tagging` and what scenes you've watched previously.
+1. Install Tag Hybrid Recommender
+   * This will show recommended similar scenes in the `Similar` tab of the `Scene Details` page to let you see scenes similar to the current scene.
