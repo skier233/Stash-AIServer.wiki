@@ -14,3 +14,7 @@
 1. Go to `Settings->Tools->AI Overhaul Settings`
 1. Under `Backend System Settings`, add a path mapping to the stash base directory.
    * For example, if your stash base directory is `C:\Stash\Stash-Server` and you're running Stash-AI-Server in docker, then you would save a path mutation with `Stash Prefix`: `C:\Stash\Stash-Server`, `Target Path`: `/app/stash`, `Slash Mode`: `Auto`
+
+## Installing plugins for AI Overhaul
+AI Overhaul is now successfully installed. However, for it to actually do anything useful, you're probably going to want to install some plugins for it which is what lets AI Overhaul recommend content, perform actions like processing videos with AI, etc.
+
