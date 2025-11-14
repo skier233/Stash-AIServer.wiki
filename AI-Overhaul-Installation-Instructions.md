@@ -25,7 +25,7 @@ AI Overhaul is now successfully installed. However, for it to actually do anythi
 
 ## Recommended Setup
 
-## Prerequisite to installing `Skier AI Tagging`
+#### Prerequisite to installing `Skier AI Tagging`
 * Ensure you have [nsfw_ai_model_server ](https://github.com/skier233/nsfw_ai_model_server?tab=readme-ov-file#nsfw-ai-tagging-enhance-your-local-content-organization) already installed with version 3.0 or newer.
 
 1. Install `Skier AI Tagging` to be able to tag images and videos.
