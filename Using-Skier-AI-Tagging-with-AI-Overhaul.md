@@ -5,3 +5,5 @@ Any time you want to perform an action with an installed plugin with AI Overhaul
 
 # Tagging Scenes
 There are a handful of different ways you can tag scenes with `Skier AI Tagging`:
+* From the Scenes Library/Search page, you can use:
+    * `Tag Selected Scenes`
