@@ -6,4 +6,4 @@
 
 ## Installing the AI Overhaul Frontend
 1. Find the Latest Release in [releases](https://github.com/skier233/Stash-AIServer/releases) and download `stash-ai-server-frontend-<version>.zip`.
-1. Unzip the contents into a folder called whatever you'd like anywhere inside <your-stash-base-directory>/plugin
+1. Unzip the contents into a folder called whatever you'd like anywhere inside `<your-stash-base-directory>/plugins`
