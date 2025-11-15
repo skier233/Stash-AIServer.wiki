@@ -12,68 +12,29 @@ Welcome to **AI Overhaul**, a hybrid FastAPI + React stack that plugs advanced A
 
 ## Why the plugin system matters
 
+Any stash python plugin that is ran as a task by the user can be implemented for AI Overhaul instead. In fact, there are many benefits to doing so:
+
 | Capability | How plugins hook in |
 |------------|---------------------|
-| **Actions / Tasks** | Register custom `ActionDefinition`s to add new buttons in Stash or automations that enqueue background work. |
-| **Services** | Provide long-running service objects (e.g., ML inference daemons) that other plugins can address through the service registry. |
-| **Recommendation sources** | Implement recommenders via `@recommender` decorator to power Similar Scenes, global discovery feeds, or custom dashboards. |
-| **HTTP & Websocket endpoints** | Expose plugin-specific REST routes or websocket listeners under `/api/v1/plugins/<name>/*`. |
-| **Migrations & settings** | Ship `alembic`-style migrations plus declarative settings forms so end users can configure plugins directly in Stash. |
-
-## Architecture at a glance
-
-```
-+---------------------+        +-------------------------+
-| Stash (Windows/mac) |<-----> | AI Overhaul Backend     |
-|  GraphQL + Webhook  | HTTP   |  FastAPI + Task Manager |
-+---------------------+        +------------+------------+
-                                              |
-                                      Plugin Runtime
-                                      (Python packages under backend/plugins/)
-                                              |
-                           +------------------+------------------+
-                           |                                      |
-                  Recommendations                      Tagging / Inference Services
-                           |                                      |
-                    Frontend React plugins <---- WebSocket/API ---> Backend actions
-```
-
-The backend talks to Stash through its official API (and optional DB access when available), queues work in the task manager, and streams updates over websockets so the frontend stays in sync. Plugins hook into every layer through well-defined registries instead of monkey-patching core modules.
+| **Actions / Tasks** | Register custom `ActionDefinition`s to add new buttons in Stash that bring context from the user's current page and what is selected directly to your plugin. Accessible to the user when you want it to be, not just in the settings menu. |
+| **Services** | Provide long-running service objects (e.g., ML inference daemons) that other plugins can address through the service registry. Plugins can be stateful and hold true caches. Stash native python plugins lose state after being executed. |
+| **Recommendation sources** | Implement recommenders via `@recommender` decorator to power Similar Scenes or global discovery feeds. |
+| **Asynchronous Plugin Tasks** | Plugin tasks are run asynchronously by default. Say goodbye to your plugin task getting blocked behind another task. |
+| **Persistent Storage** | Efficiently store data from your plugin directly to the AI Overhaul database easily. You can also easily use `alembic`-style migrations for creating and managing your plugins database table |
+| **Dependency management** | True dependency management built-in. Define your dependencies and AI Overhaul will ensure they are installed for the user.  |
 
 ## Getting started as a plugin author
 
-1. **Clone + install**
-   ```powershell
-   git clone https://github.com/skier233/stash-ai-server
-   cd stash-ai-server/backend
-   pip install -e .[dev]
-   cp config.sample.env config.env
-   ```
-2. **Copy the plugin template**
-   - `backend/plugins/baseline_popularity_plugin` is a minimal recommender.
-   - `backend/plugins/skier_aitagging_plugin` shows advanced tagging pipelines.
-3. **Register your components**
-   - Use `@recommender`, `@action`, or `services.registry.register` to advertise capabilities.
-   - Define `plugin.yml` and optional migrations under `plugins/<name>/migrations/`.
-4. **Run the dev server**
-   ```powershell
-   # from repo root
-   docker compose up backend_dev --build
-   ```
-   The backend hot-reloads plugin code when mounted via the dev compose target.
-5. **Test + document**
-   - Add unit tests under `backend/tests/` or plugin-specific suites.
-   - Document new settings in the plugin’s README/`plugin.yml`.
+A great place to get started developing plugins for **AI Overhaul** is by looking through the example plugins in the [official plugin catalog](https://github.com/skier233/AIOverhaul_Plugin_Catalog_Official).
 
 ## Contributing to the core project
 
-- **Bug fixes / features** – open a PR against `main`; include tests plus a short summary in `README.md` if behavior changes.
+- **Bug fixes / features** – open a PR against `main`;
 - **Plugin runtime improvements** – edit `stash_ai_server/plugin_runtime/*`; keep backwards compatibility with existing plugin manifests.
 - **Recommendation framework** – extend `stash_ai_server/recommendations/*` with new helpers or context definitions so all plugins benefit.
-- **Frontend** – update components under `frontend/src/` (React + Vite) and run `npm run build` before committing.
-- **Docs** – augment `README.md`, this file, or plugin-specific docs to help others ramp up quickly.
+- **Frontend** – update components under `frontend/src/` (React + Vite) and run `npm run build` and ensure the frontend continues to work before committing.
 
-Before contributing, check open issues/discussions for coordination, follow the existing formatting/linting rules (see `pyproject.toml` and ESLint config), and run at least the relevant `pytest backend/tests/...` targets or frontend unit tests.
+Before contributing, check open issues/discussions for coordination.
 
 ---
-**Need help?** File an issue, tag `@skier233`, or drop into the community Discord to brainstorm new plugin ideas. Contributions of all sizes—bug fixes, doc tweaks, or full-blown AI pipelines—are welcome.
+**Need help?** File an issue, tag `@skier233`, or drop into the [Discord ](https://discord.gg/GBYYzRGg4Z) to brainstorm new plugin ideas. Contributions of all sizes, bug fixes, doc tweaks, or tests are appreciated.
