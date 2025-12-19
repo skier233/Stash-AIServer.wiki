@@ -19,7 +19,7 @@
 2. With the backend already running, run `Settings -> Tasks -> Setup AI Overhaul Plugin settings` to finish wiring the UI to the backend.
 
 ## Quick Health Check (System Status)
-
+<img width="2454" height="358" alt="image" src="https://github.com/user-attachments/assets/e3d786d2-e08b-4d5f-ba7f-e46d3a054f40" />
 Open `Settings -> Tools -> AI Overhaul Settings` and look at **System Status**. A healthy setup shows green "Ready", backend connected, versions compatible, and the stash database path marked OK (see screenshot). If anything is red, fix that first.
 
 ## Path Mappings (when and how)
