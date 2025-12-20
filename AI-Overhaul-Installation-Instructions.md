@@ -18,6 +18,11 @@
 1. In stash go to `Settings -> Plugins`, find **AI Overhaul** in the available plugins list, and install it. Repeat this to update when a new version is published.
 2. With the backend already running, run `Settings -> Tasks -> Setup AI Overhaul Plugin settings` to finish wiring the UI to the backend.
 
+## Browsing from a Different Machine
+If you will use stash from a browser on a different computer than the computer running AI Overhaul Backend:
+1. Set the backend URL to something reachable from that browser (e.g., your internal LAN IP). If you expose it publicly to the internet, set a **Shared API Key** in both Backend System Settings and the AI Overhaul plugin settings in stash, and place stash-ai-server behind an HTTPS reverse proxy.
+2. Update the CSP allowlist: edit `<stash_root>/plugins/community/AIOverhaul/AIOverhaul.yml` and add your backend URL under `csp: connect-src` so the browser can talk to it.
+
 ## Quick Health Check (System Status)
 <img width="1234" height="223" alt="image" src="https://github.com/user-attachments/assets/5c96337e-d3b1-482f-99c2-b595b0854866" />
 
