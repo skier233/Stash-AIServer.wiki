@@ -4,7 +4,7 @@ Welcome to **AI Overhaul**, a hybrid FastAPI + React stack that plugs advanced A
 
 ## What the project provides
 
-- **Backend orchestration** – a FastAPI service that brokers tasks between Stash and AI workers (tagging pipelines, recommendation engines, auto-markers, etc.) with SQLite/Alembic persistence and async task management.
+- **Backend orchestration** – a FastAPI service that brokers tasks between Stash and AI workers (tagging pipelines, recommendation engines, auto-markers, etc.) with PostGres/Alembic persistence and async task management.
 - **Frontend plugin** – React based frontend that allows users to directly run plugin tasks with context from any page in stash, new pages like the recommended scenes page, similar scenes pages for users to see recommended content provided by plugins
 - **Plugin registry** – [a declarative registry (Python)](https://github.com/skier233/AIOverhaul_Plugin_Catalog_Official) where plugins can be defined without affecting core backend code. Custom registries are support and the base registry is included for users by default so any plugins you contribute to this registry users can easily install from in stash.
 - **Recommendation engine framework** – shared models/utilities (`stash_ai_server.recommendations.*`) so plugins can fetch scenes, score them, and stream typed payloads back to the UI.
