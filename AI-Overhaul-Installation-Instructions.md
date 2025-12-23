@@ -36,6 +36,8 @@ Path mappings are only needed when file paths differ between stash and Stash-AI-
    * Example (Windows stash, Linux/Docker backend): `Stash Path` `E:\Media\` -> `Stash-AI-Server Path` `/media/`.
 3. If stash and the backend share identical paths, you do not need a mapping.
 
+If path mappings are needed, make sure AI Overhaul has path mappings that allow it to be able to access the root folder of your *stash installation* as well as the stash 
+
 ## Installing AI Overhaul Plugins
 Once the backend and frontend are set, install extra AI Overhaul plugins to unlock features.
 1. Go to `Settings -> Tools -> AI Overhaul Settings`.
