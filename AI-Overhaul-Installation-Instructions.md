@@ -50,7 +50,7 @@ Once the backend and frontend are set, install extra AI Overhaul plugins to unlo
 
 1. Install `Skier AI Tagging` to tag images and videos.
    * If your nsfw_ai_model_server sees different paths than stash, configure a path mapping inside the plugin settings.
-   * If your nsfw_ai_model_server is at a different URL than the default, update it there.
+   * If your nsfw_ai_model_server is at a different URL than the default, update it in `AI Overhaul Settings` -> `Skier AI Tagging` -> `Configure` -> `Remote Service Url`
    * For more info see [Using Skier AI Tagging](https://github.com/skier233/Stash-AIServer/wiki/Using-Skier-AI-Tagging-with-AI-Overhaul).
 1. Install `Personalized TF-IDF Recommender`** to get recommendations on the `Recommended Scenes` page based on tagging and watch history.
 1. Install `Tag Hybrid Recommender`** to get similar-scene suggestions in the `Similar` tab on scene details.
