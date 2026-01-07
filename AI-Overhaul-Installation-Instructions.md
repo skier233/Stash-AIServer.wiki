@@ -36,6 +36,11 @@ Path mappings are only needed when file paths differ between stash and Stash-AI-
    * Example (Windows stash, Linux/Docker backend): `Stash Path` `E:\Media\` -> `Stash-AI-Server Path` `/media/`.
 3. If stash and the backend share identical paths, you do not need a mapping.
 
+### Plugin Path Mappings
+Plugins that use a remote server (such as skier_ai_tagging) may also need path mappings.
+1. To add plugin-specific path mappings, Go to `Settings -> Tools -> AI Overhaul Settings` and scroll down to the plugin and select `Configure`
+2. Add the path mapping for that plugin similar to above for the Stash-AI-Server
+
 If path mappings are needed, make sure AI Overhaul has path mappings that allow it to be able to access the root folder of your *stash installation* as well as the stash 
 
 ## Installing AI Overhaul Plugins
