@@ -10,7 +10,7 @@
 ### Docker
 1. Download the latest `stash-ai-server-docker-*.zip` release and unzip it.
 2. (Optional) Edit `config.env` if you need to change ports or DB settings.
-3. Install dependencies: `./scripts/install.ps1 -StashRoot <path-to-your-stash-root>` (Windows PowerShell) or `./scripts/install.sh -StashRoot <path-to-your-stash-root>` (Linux/macOS).
+3. Install dependencies: `./scripts/install.ps1 -StashRoot <path-to-your-stash-root>` (Windows PowerShell) or `./scripts/install.sh -s <path-to-your-stash-root>` (Linux/macOS).
 4. Start the backend: `./scripts/start.ps1` or `./scripts/start.sh`. The backend must be running before the frontend setup task.
 5. Update later with `./scripts/update.ps1` or `./scripts/update.sh` from the same folder.
 
